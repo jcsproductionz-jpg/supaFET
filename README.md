@@ -1,4 +1,4 @@
-Download Supa FET v1.4.3
+Download Supa FET v1.4.3 
 Supa FET is a free FET-style compressor and limiter for Akai MPC standalone, built by Supa Clean Audio. Grab transients, glue a drum bus, level a vocal or smash drums in All mode, right on the MPC with no computer needed.
 
 Tested on Akai MPC X SE and MPC Key 37 G2.
