@@ -12,26 +12,13 @@ https://youtu.be/_z8-WWJfEJ4
 
 What's new in 1.5.0
 
-
-
-
-
-Rebuilt on the latest MPC plugin SDK (1.2). Same sound and presets you know.
-
-
-
-More reliable taps: Sat Band buttons respond better to single taps.
-
-
-
-Cleaner screen: larger value text and evenly spaced Q-Link highlights.
-
-
-
+DRIVE button: one push of vintage FET colour. The lows thicken like an input transformer, and a class-A style output stage adds warm 2nd and 3rd harmonics. The harder it compresses, the more colour you get. Level stays about the same, so you're comparing tone, not volume.
+New preset: Drive Colour. Drum Smash, Parallel Drums and Bass Hold now use Drive.
+Rebuilt on the latest MPC plugin SDK (1.2):
+Bigger touch areas on the Ratio and Meter buttons
+Larger value text
+Lighter VU graphics, using less memory
 MPC Sample support: runs as Knob FX.
-
-
-
 Free update for owners. Saved projects still open.
 
 
